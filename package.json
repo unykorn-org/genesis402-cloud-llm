@@ -4,6 +4,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test test/worker.test.mjs"
+    "test": "node --test test/worker.test.mjs ssr-worker/worker.test.mjs"
   }
 }
