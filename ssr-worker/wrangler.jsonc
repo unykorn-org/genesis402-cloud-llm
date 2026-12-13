@@ -17,6 +17,14 @@
     {
       "pattern": "www.genesis402.com/",
       "zone_name": "genesis402.com"
+    },
+    {
+      "pattern": "genesis402.com/api/live/*",
+      "zone_name": "genesis402.com"
+    },
+    {
+      "pattern": "www.genesis402.com/api/live/*",
+      "zone_name": "genesis402.com"
     }
   ]
 }
